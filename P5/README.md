@@ -57,15 +57,17 @@ En cada iteración, `show()` envía la población a `WebGUI.showParticles` y la 
 - **Colapso de hipótesis en zonas simétricas y en parado:** sin suavizado en el producto de verosimilitudes, unas pocas lecturas eliminaban demasiado pronto la hipótesis correcta, y actualizar con el robot detenido concentraba todas las partículas en un solo punto. Introducir `TEMPER = 0.15`, los umbrales mínimos de movimiento (`MIN_TRANS`, `MIN_ROT`) y la dispersión tras el remuestreo estabilizó el comportamiento del filtro.
 
 
-## Vídeos de funcionamiento
+## Vídeos del funcionamiento
 
 A continuación se recogen cuatro pruebas para evaluar el comportamiento del algoritmo en distintas situaciones:
 
 ### Funcionamiento
 
-Ejecución estándar con los parámetros por defecto (`DRIVE_V = 0.3 m/s`, `DRIVE_W = 0.8 rad/s`). Se observa la distribución inicial de las `1000` partículas por todo el mapa, la convergencia progresiva hacia la posición real del robot, la reducción dinámica de la población cuando el ajuste se consolida y el seguimiento continuo durante el recorrido por la vivienda.
+Ejecución estándar con los parámetros por defecto (`DRIVE_V = 0.3`, `DRIVE_W = 0.8`). Se observa la distribución inicial de las 1000 partículas por todo el mapa, la convergencia progresiva hacia la posición real del robot, la reducción dinámica de la población cuando el ajuste se consolida y el seguimiento continuo durante el recorrido por la vivienda.
 
 
+
+https://github.com/user-attachments/assets/fc6efa8a-5b8d-49d0-9367-8bafeb1eaa7a
 
 
 
@@ -75,13 +77,17 @@ Prueba en la que la población degenera y deja de explicar las lecturas del sens
 
 
 
+https://github.com/user-attachments/assets/e4610b49-b526-4aac-b896-ca761d5d1cd4
+
 
 
 ### Ejecución con velocidades dobladas
 
-Prueba de exigencia ejecutada al doble de velocidad lineal y angular (`DRIVE_V = 0.6 m/s`, `DRIVE_W = 1.6 rad/s`). Permite comprobar cómo responde el modelo de movimiento y la frecuencia de actualización (`10 Hz`) ante desplazamientos y giros más bruscos.
+Prueba de exigencia ejecutada al doble de velocidad lineal y angular (`DRIVE_V = 0.6`, `DRIVE_W = 1.6`). Permite comprobar cómo responde el modelo de movimiento ante desplazamientos y giros más bruscos.
 
 
+
+https://github.com/user-attachments/assets/81da8c2b-2e4a-4855-9eee-e94630428b75
 
 
 
@@ -89,5 +95,8 @@ Prueba de exigencia ejecutada al doble de velocidad lineal y angular (`DRIVE_V =
 
 Una vez que el robot está correctamente localizado con la población reducida, lo desplazo manualmente en Gazebo a otra estancia del mapa sin que la odometría registre el traslado. Se aprecia cómo la discrepancia repentina con el láser provoca la pérdida de verosimilitud, la inyección de partículas aleatorias y el reinicio de la población hasta volver a converger en la nueva ubicación.
 
+
+
+https://github.com/user-attachments/assets/73a4f535-e67f-4659-83c6-b6c69566fcc7
 
 
