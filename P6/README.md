@@ -186,7 +186,17 @@ Los vídeos se han grabado en el **circuito simple**, ya que es el único circui
 Vuelta completa con el modelo:
 
 
+https://github.com/user-attachments/assets/f3a6ec08-05fe-49e3-974e-e703b496f2d6
+
 
 ### Robustez y recuperación ante pérdida de línea
 
 Respuesta al arrancar descentrado o perder momentáneamente la línea roja:
+
+
+https://github.com/user-attachments/assets/efb14daf-380a-4dcc-97f4-97c3aff6f1f5
+
+
+
+https://github.com/user-attachments/assets/da7c7f01-b843-43f6-a179-e25a2c1c6ea6
+
